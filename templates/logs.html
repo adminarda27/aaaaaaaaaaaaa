@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ログ一覧</title>
+</head>
+<body>
+    <h1>アクセスログ</h1>
+    <ul>
+    {% for id, data in logs.items() %}
+        <li><strong>{{ data['username'] }}</strong> ({{ id }})<br>
+        IP: {{ data['ip'] }}<br>
+        国: {{ data['country'] }}, 地域: {{ data['region'] }}<br>
+        UA: {{ data['user_agent'] }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
